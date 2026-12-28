@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101b19" />
+  <title>月令｜視覺小說試玩</title>
+  <link rel="stylesheet" href="css/game.css" />
+</head>
+<body>
+  <main id="game" class="game-root" aria-live="polite">
+    <section id="start-screen" class="screen start-screen is-active" aria-label="開始畫面">
+      <div class="ambient-orb orb-one"></div>
+      <div class="ambient-orb orb-two"></div>
+      <div class="start-copy">
+        <p class="eyebrow" data-text="startEyebrow">THE TWELVE MONTH BLOOMS</p>
+        <h1 data-text="gameTitle">月令</h1>
+        <p class="start-subtitle" data-text="startSubtitle">十二月令花精・視覺小說試玩原型</p>
+        <div class="ornament-line"><span></span><i>✦</i><span></span></div>
+        <p class="start-description" data-text="startDescription">循著月令，走進花開之前的故事。</p>
+        <button id="start-button" class="primary-button" type="button">
+          <span data-text="startButton">開始遊戲</span><b aria-hidden="true">→</b>
+        </button>
+        <p class="start-footnote" data-text="prototypeNote">試玩版本｜角色、場景與劇情皆為佔位內容</p>
+      </div>
+      <div class="start-art" aria-hidden="true">
+        <div class="moon-halo"></div>
+        <img src="assets/scene-placeholder.svg" alt="" class="start-scene-art" />
+        <div class="vertical-caption">THE STORY BEGINS WITH A BLOOM</div>
+      </div>
+      <div class="screen-corner corner-tl"></div><div class="screen-corner corner-br"></div>
+    </section>
+
+    <section id="chapter-screen" class="screen chapter-screen" aria-label="章節選擇" hidden>
+      <header class="screen-header">
+        <button class="text-button back-home" id="back-to-start" type="button"><span aria-hidden="true">←</span><span data-text="backToTitle">返回標題</span></button>
+        <p class="eyebrow" data-text="chapterEyebrow">STORY ARCHIVE</p>
+      </header>
+      <div class="chapter-content">
+        <p class="section-kicker" data-text="chapterKicker">循著花期，拾起故事</p>
+        <h2 data-text="chapterTitle">章節選擇</h2>
+        <p class="section-description" data-text="chapterDescription">選擇想閱讀的篇章。現在開放序章試讀。</p>
+        <div class="chapter-list" id="chapter-list">
+          <button class="chapter-card chapter-open" id="prologue-button" type="button">
+            <span class="chapter-number">PROLOGUE</span>
+            <span class="chapter-main"><strong data-text="prologueTitle">序</strong><small data-text="prologueSubtitle">花開之前</small></span>
+            <span class="chapter-action" data-text="chapterEnter">進入篇章 <b>→</b></span>
+            <span class="chapter-flower" aria-hidden="true">✿</span>
+          </button>
+          <div class="chapter-card chapter-locked" aria-disabled="true">
+            <span class="chapter-number">CHAPTER 01</span>
+            <span class="chapter-main"><strong data-text="chapterOneTitle">第一章</strong><small data-text="lockedLabel">尚未開放</small></span>
+            <span class="lock-mark" aria-hidden="true">⌑</span>
+          </div>
+          <div class="chapter-card chapter-locked" aria-disabled="true">
+            <span class="chapter-number">CHAPTER 02</span>
+            <span class="chapter-main"><strong data-text="chapterTwoTitle">第二章</strong><small data-text="lockedLabel">尚未開放</small></span>
+            <span class="lock-mark" aria-hidden="true">⌑</span>
+          </div>
+        </div>
+      </div>
+      <p class="screen-footnote" data-text="chapterFootnote">目前僅供流程與介面測試，正式章節內容將於後續更新。</p>
+    </section>
+
+    <section id="story-screen" class="screen story-screen" aria-label="序章故事" hidden>
+      <div class="story-backdrop"></div>
+      <header class="story-topbar">
+        <button class="text-button story-back" id="story-back" type="button"><span aria-hidden="true">←</span><span data-text="backToChapters">返回章節選擇</span></button>
+        <div class="story-chapter-label"><span class="tiny-flower">✿</span><span data-text="storyChapterLabel">序・花開之前</span></div>
+        <div class="story-progress"><span id="line-counter">01 / 05</span><span class="progress-track"><i id="progress-fill"></i></span></div>
+      </header>
+
+      <div class="story-scene" id="story-scene">
+        <div class="scene-caption"><span data-text="scenePlaceholderLabel">SCENE PLACEHOLDER</span><i></i><span data-text="scenePlaceholderTitle">月下庭園</span></div>
+        <div class="floating-petals petal-a">✧</div><div class="floating-petals petal-b">✿</div><div class="floating-petals petal-c">✧</div>
+        <aside class="character-card" aria-label="角色卡佔位">
+          <div class="card-topline"><span data-text="characterCardLabel">CHARACTER FILE</span><span>NO. 000</span></div>
+          <div class="card-portrait-wrap"><img src="assets/character-placeholder.svg" alt="角色立繪佔位圖" /></div>
+          <div class="card-info">
+            <span class="card-tag" data-text="characterTag">PROLOGUE CHARACTER</span>
+            <h3 data-text="characterName">？？？</h3>
+            <p data-text="characterRole">序章登場角色｜設定待補</p>
+          </div>
+          <div class="card-bottomline"><span data-text="characterCardNote">角色資料佔位</span><span>✦</span></div>
+        </aside>
+        <div class="character-standee" aria-hidden="true">
+          <div class="standee-glow"></div>
+          <img src="assets/character-placeholder.svg" alt="" />
+          <span class="standee-label" data-text="portraitPlaceholder">CHARACTER ART PLACEHOLDER</span>
+        </div>
+        <div class="scene-stamp" aria-hidden="true"><span>月</span><i>✿</i></div>
+      </div>
+
+      <button id="dialogue-advance" class="dialogue-box" type="button" aria-label="點擊繼續對話">
+        <span class="dialogue-topline"><span id="speaker-name">旁白</span><span class="dialogue-hint" data-text="clickToContinue">點擊畫面繼續</span></span>
+        <span id="dialogue-text" class="dialogue-text">夜色沉靜，月光落在尚未綻放的花枝上。</span>
+        <span class="dialogue-bottomline"><span data-text="dialoguePlaceholderNote">對話內容為試玩佔位，可於文字檔修改</span><span class="advance-mark" aria-hidden="true">⌄</span></span>
+      </button>
+    </section>
+
+    <section id="ending-screen" class="screen ending-screen" aria-label="序章結束" hidden>
+      <div class="ending-grain"></div>
+      <div class="ending-content">
+        <p class="eyebrow" data-text="endingEyebrow">END OF PROLOGUE</p>
+        <div class="ending-ornament">✧</div>
+        <h2 data-text="endingTitle">序章結束</h2>
+        <p data-text="endingDescription">故事將在下一次花開時繼續。</p>
+        <button id="return-chapters" class="primary-button ending-button" type="button"><span data-text="returnChapterButton">返回章節選擇</span><b aria-hidden="true">→</b></button>
+      </div>
+    </section>
+  </main>
+  <script src="js/game.js"></script>
+</body>
+</html>

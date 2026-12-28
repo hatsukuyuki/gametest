@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" fill="none">
+<defs>
+ <linearGradient id="hair" x1="160" y1="80" x2="445" y2="820" gradientUnits="userSpaceOnUse"><stop stop-color="#d5d4b9"/><stop offset=".4" stop-color="#879987"/><stop offset="1" stop-color="#263b30"/></linearGradient>
+ <linearGradient id="robe" x1="220" y1="350" x2="380" y2="890" gradientUnits="userSpaceOnUse"><stop stop-color="#c9c7a8"/><stop offset=".55" stop-color="#718875"/><stop offset="1" stop-color="#263b30"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#d3c89e" stop-opacity=".26"/><stop offset="1" stop-color="#d3c89e" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="300" cy="470" rx="260" ry="380" fill="url(#glow)"/>
+<!-- placeholder silhouette: intentionally generic and replaceable -->
+<path d="M214 162C205 82 247 35 310 39C395 43 429 112 415 222L447 472L416 681L370 821H180L146 625L160 405L181 246L214 162Z" fill="url(#hair)" fill-opacity=".94"/>
+<path d="M231 130C248 89 286 72 324 83C370 96 386 139 371 188C360 225 338 254 300 257C256 254 224 222 218 179C216 162 221 144 231 130Z" fill="#c5c7ad" fill-opacity=".88"/>
+<path d="M215 143C198 93 250 50 314 50C385 50 423 103 406 188C393 149 370 133 345 123C311 110 276 119 255 146C242 164 235 192 235 222C211 199 204 169 215 143Z" fill="#d8d4bd"/>
+<path d="M222 212C230 285 195 327 173 377C150 435 170 546 145 636C127 697 137 775 179 827L229 815L253 583L269 363L222 212Z" fill="#718778" fill-opacity=".84"/>
+<path d="M378 208C367 286 407 337 430 390C456 450 423 563 453 646C473 707 455 786 416 837L365 820L348 580L330 355L378 208Z" fill="#526d5b" fill-opacity=".9"/>
+<path d="M234 260C257 285 342 289 367 259L395 370C371 416 335 444 300 445C264 443 227 414 205 369L234 260Z" fill="#d4d0b7" fill-opacity=".92"/>
+<path d="M205 365C229 402 265 423 300 426C341 423 378 400 397 363C433 420 460 526 458 638L414 847H176L141 640C142 519 166 422 205 365Z" fill="url(#robe)"/>
+<path d="M300 429L278 847H329L300 429Z" fill="#d9c9a1" fill-opacity=".34"/>
+<path d="M219 448C251 476 268 508 274 554M381 446C351 476 334 510 327 554" stroke="#e3d8b5" stroke-opacity=".42" stroke-width="5"/>
+<path d="M226 380C244 401 267 414 300 418C333 414 356 400 375 380" stroke="#e2d6b4" stroke-opacity=".7" stroke-width="4"/>
+<path d="M300 420C285 454 282 473 300 492C318 473 315 454 300 420Z" fill="#d8c497" fill-opacity=".8"/>
+<path d="M192 92C154 167 173 254 148 335M412 92C453 170 421 264 451 343" stroke="#d4d1b6" stroke-opacity=".7" stroke-width="12" stroke-linecap="round"/>
+<g fill="#d9c79b" fill-opacity=".72"><circle cx="236" cy="147" r="5"/><circle cx="365" cy="154" r="5"/><circle cx="300" cy="77" r="7"/></g>
+<g stroke="#d8c9a3" stroke-opacity=".55" stroke-width="2" fill="none"><path d="M300 493C279 518 268 544 269 575M300 493C322 517 334 543 331 575"/><path d="M300 532C278 560 263 596 264 630M300 532C324 562 338 596 336 630"/></g>
+<text x="300" y="880" fill="#d4c49c" fill-opacity=".6" font-family="serif" font-size="12" letter-spacing="5" text-anchor="middle">CHARACTER PLACEHOLDER</text>
+</svg>
